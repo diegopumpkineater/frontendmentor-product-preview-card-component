@@ -76,11 +76,11 @@ h1 {
 }
 
 p {
-  color: var(--grey);
+  color: hsl(228, 12%, 48%);
 }
 
 .price-box .price {
-  color: var(--light-green);
+  color: hsl(158, 36%, 37%);
 }
 
 @media screen and (min-width: 48em) {

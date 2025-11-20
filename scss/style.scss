@@ -90,11 +90,11 @@ h1{
 }
 
 p{
-    color: var(--grey);
+    color: $greyColor;
 }
 
 .price-box .price{
-    color: var(--light-green);
+    color: $lightGreenColor;
 }
 
 @media screen and (min-width: 48em) {
