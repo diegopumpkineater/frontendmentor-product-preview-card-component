@@ -37,7 +37,8 @@ main{
 
     .card-image{
         width: 100%;
-        height: auto;
+        height: 100%;
+        object-fit: cover;
         border-radius: 1rem 1rem 0 0;
     }   
 
